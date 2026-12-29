@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finish the Lyric</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%2318232f%22/%3E%3Crect x=%2211%22 y=%223.5%22 width=%2210%22 height=%2216%22 rx=%225%22 fill=%22%23ff8a2b%22/%3E%3Cpath d=%22M7 14.5a9 9 0 0 0 18 0M16 23.5V28M11 28h10%22 fill=%22none%22 stroke=%22%23f1f5f8%22 stroke-width=%222.6%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="setup" hidden>
+  <header>
+    <h1>Finish the Lyric</h1>
+    <p>Drag the tracks into the order you want to play them.</p>
+  </header>
+  <div id="bulk">
+    <button id="all-on" class="quiet">Turn all on</button>
+    <button id="all-off" class="quiet">Turn all off</button>
+  </div>
+  <ul id="library"></ul>
+  <button id="add" class="quiet">Add a track</button>
+  <footer>
+    <span id="setup-error" role="alert"></span>
+    <span id="count"></span>
+    <button id="play" class="primary">Start game</button>
+    <button id="continue" class="primary" hidden></button>
+  </footer>
+</main>
+
+<main id="game" hidden>
+  <div id="backdrop" aria-hidden="true"></div>
+  <div id="top">
+    <button id="quit" class="quiet">Back to tracks</button>
+    <ol id="garland" aria-hidden="true"></ol>
+    <span id="progress"></span>
+  </div>
+  <section id="stage">
+    <p id="song"></p>
+    <p id="cue"></p>
+    <p id="answer" aria-live="polite"></p>
+    <p id="status" aria-live="polite"></p>
+  </section>
+  <p id="error" role="alert"></p>
+  <div id="controls"></div>
+</main>
+
+<dialog id="editor">
+  <form method="dialog">
+    <h2 id="editor-title"></h2>
+    <div class="pair">
+      <label>Artist <input name="artist" autocomplete="off"></label>
+      <label>Title <input name="title" required autocomplete="off"></label>
+    </div>
+    <label>Your line (you sing this) <textarea name="cue" rows="2" required></textarea></label>
+    <label>The answer (the player sings this) <textarea name="answer" rows="3" required></textarea></label>
+    <fieldset data-kind="instrumental"><legend>Instrumental</legend></fieldset>
+    <fieldset data-kind="original"><legend>Original</legend></fieldset>
+    <fieldset data-kind="cover">
+      <legend>Cover photo</legend>
+      <label>Shown dimmed behind the lyric (optional) <input type="file" id="cover-file" accept=".jpg,.jpeg,.png,.webp,.gif,.avif"></label>
+      <img id="cover-preview" alt="Cover preview" hidden>
+      <div><button type="button" id="cover-remove" class="quiet">Remove photo</button></div>
+    </fieldset>
+    <p id="editor-error" role="alert"></p>
+    <div class="actions">
+      <button type="button" id="delete" class="quiet danger">Delete track</button>
+      <span></span>
+      <button type="button" id="cancel" class="quiet">Cancel</button>
+      <button type="submit" id="save" class="primary">Save track</button>
+    </div>
+  </form>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
