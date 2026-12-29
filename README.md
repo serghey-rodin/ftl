@@ -1,9 +1,9 @@
 # Finish the Lyric
 
-A party game for people who sing in the car. You sing the first part of a line, hand over the mic,
+A sing-along game for parties. You sing the first part of a line, hand over the mic,
 and your friend has to finish it while the music keeps playing.
 
-![The answer screen: the host's line in white, the rest of the lyric in orange](docs/screenshot.jpg)
+![The answer screen: the host's line in white, the rest of the lyric in orange](docs/answer-screen.jpg)
 
 ## Where it comes from
 
