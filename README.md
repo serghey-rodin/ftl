@@ -3,6 +3,8 @@
 A party game for people who sing in the car. You sing the first part of a line, hand over the mic,
 and your friend has to finish it while the music keeps playing.
 
+![The answer screen: the host's line in white, the rest of the lyric in orange](docs/screenshot.jpg)
+
 ## Where it comes from
 
 This app is inspired by [Myles (@onairmyles)](https://www.instagram.com/onairmyles/reels/), a guy from New York
